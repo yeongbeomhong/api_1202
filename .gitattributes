@@ -1,0 +1,4 @@
+external/ddsp_guitar/checkpoints/*.ckpt filter=lfs diff=lfs merge=lfs -text
+external/sf2/FluidR3_GM.sf2 filter=lfs diff=lfs merge=lfs -text
+external/sf2/[GD]_Steinway_Model_D274.sf2 filter=lfs diff=lfs merge=lfs -text
+external/sf2/*.sf2 filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,50 @@
+# Voice-to-Instrument API Dependencies (v1124)
+
+# Core ML/Audio
+# torch==2.9.0+cu128
+# torchaudio==2.9.0+cu128
+# torch==2.9.0+cu128 is the only version of torch which works with ddsp_guitar libary properly. 
+# You must avoid pip command's automatic search toward latest version of torch(2.9.1), and manually install torch==2.9.0
+# To do this, Enter commands below in your terminal.
+# (1) wget torch-2.9.0+cu128-cp310-cp310-manylinux_2_28_x86_64.whl
+# (2) wget torchaudio-2.9.0+cu128-cp310-cp310-manylinux_2_28_x86_64.whl
+# (3) pip install torch-2.9.0+cu128-cp310-cp310-manylinux_2_28_x86_64.whl
+# (4) pip install torchaudio-2.9.0+cu128-cp310-cp310-manylinux_2_28_x86_64.whl
+
+pytorch-lightning>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Audio Processing
+librosa>=0.10.0
+soundfile>=0.12.0
+pedalboard>=0.9.0
+pyloudnorm>=0.1.1
+resampy>=0.4.2
+
+# MIDI
+pretty_midi>=0.2.10
+mido>=1.3.0
+pyfluidsynth>=1.3.0  # Optional, for SF2 rendering
+
+# Pitch/Transcription
+crepe>=0.0.13
+basic-pitch>=0.3.0
+onnxruntime>=1.16.0  # For BasicPitch ONNX models
+
+# Key Detection
+essentia>=2.1b6.dev1110
+tensorflow>=2.13.0  # For KeyNet
+
+# Text/Embeddings
+transformers>=4.30.0
+laion-clap>=1.1.0
+
+# Utilities
+pydantic>=2.0.0
+tqdm>=4.65.0
+
+# HTTP API Server (optional, for api_http.py)
+fastapi>=0.104.0
+uvicorn>=0.24.0
+python-multipart>=0.0.6  # For file uploads

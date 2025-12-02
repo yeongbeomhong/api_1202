@@ -1,0 +1,4 @@
+Text: 
+ParsedInstrument: 
+KeyMode: auto
+FX: reverb_mix=0.000, room=0.000, delay_mix=0.000, chorus_mix=0.000, drive_db=0.000, eq_low_db=0.000, eq_high_db=0.000
